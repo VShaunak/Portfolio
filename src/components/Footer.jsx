@@ -67,7 +67,7 @@ export default function Footer({ onNavigate }) {
             <Github className="w-3.5 h-3.5" />
           </a>
           <a
-            href={siteConfig.linkedin || "https://www.linkedin.com/in/shaunak-vidwans/"}
+            href={siteConfig.linkedin || "https://www.linkedin.com/in/shaunak-vidwans-4a55763b5/"}
             target="_blank"
             rel="noopener noreferrer"
             className="p-2 rounded-full bg-[#f1f3f4] dark:bg-[#202124] hover:bg-[#e8eaed] dark:hover:bg-[#303134] text-[#3c4043] dark:text-[#bdc1c6] transition"

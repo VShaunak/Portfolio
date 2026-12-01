@@ -11,7 +11,7 @@ export const siteConfig = {
   
   // Public Social & Contact Links
   github: "https://github.com/VShaunak",
-  linkedin: "https://www.linkedin.com/in/shaunak-vidwans/", // Configurable placeholder / default
+  linkedin: "https://www.linkedin.com/in/shaunak-vidwans-4a55763b5/", // Configurable placeholder / default
   email: "shaunakvidwans.work@gmail.com", // Configurable placeholder / contact email
   
   // Location Note: Strictly adhering to privacy requirements (no street/residential address)

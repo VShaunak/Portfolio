@@ -482,7 +482,7 @@ export default function HomePage({ onNavigate }) {
             </a>
 
             <a
-              href={siteConfig.linkedin || "https://www.linkedin.com/in/shaunak-vidwans/"}
+              href={siteConfig.linkedin || "https://www.linkedin.com/in/shaunak-vidwans-4a55763b5/"}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-white dark:bg-[#202124] hover:bg-[#f1f3f4] dark:hover:bg-[#303134] text-xs font-medium text-[#202124] dark:text-white border border-[#dadce0] dark:border-[#3c4043] transition shadow-2xs"

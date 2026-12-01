@@ -140,7 +140,7 @@ You can modify contact details, add your resume PDF, or add new YouTube demonstr
 export const siteConfig = {
   name: "Shaunak Vidwans",
   github: "https://github.com/VShaunak",
-  linkedin: "https://www.linkedin.com/in/shaunak-vidwans/",
+  linkedin: "https://www.linkedin.com/in/shaunak-vidwans-4a55763b5/",
   email: "shaunakvidwans.work@gmail.com",
   
   // Set this when you place your PDF into public/resume/

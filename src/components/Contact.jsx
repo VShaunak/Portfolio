@@ -137,7 +137,7 @@ export default function Contact() {
 
             {/* LinkedIn Card */}
             <a
-              href={siteConfig.linkedin || "https://www.linkedin.com/in/shaunak-vidwans/"}
+              href={siteConfig.linkedin || "https://www.linkedin.com/in/shaunak-vidwans-4a55763b5/"}
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-3.5 p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-950/60 border border-slate-200/80 dark:border-slate-800 hover:border-blue-500/50 transition group"
@@ -148,7 +148,7 @@ export default function Contact() {
               <div className="min-w-0">
                 <div className="text-xs font-mono text-slate-400 uppercase">LinkedIn Profile</div>
                 <div className="text-sm font-semibold text-slate-800 dark:text-slate-200 truncate">
-                  linkedin.com/in/shaunak-vidwans
+                  linkedin.com/in/shaunak-vidwans-4a55763b5
                 </div>
               </div>
             </a>
